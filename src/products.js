@@ -6,8 +6,8 @@ const media = (file) => `${process.env.PUBLIC_URL}/media/${file}`;
 
 const products = [
   { id: 1, name: 'Core Classics Vinyl LP', category: 'Music', price: 2999, icon: '💿', description: '12-inch vinyl, 10 tracks', image: media('vinyl-cover.png') },
-  { id: 2, name: 'Beat Pack Vol. 1', category: 'Music', price: 1999, icon: '🎹', description: '15 royalty-free beats, WAV + stems', digital: true, preview: media('beat-pack-preview.mp3') },
-  { id: 3, name: 'Drum Sample Pack', category: 'Music', price: 999, icon: '🥁', description: '200 one-shots and loops', digital: true, preview: media('sample-pack-preview.mp3') },
+  { id: 2, name: 'Beat Pack Vol. 1', category: 'Music', price: 1999, icon: '🎹', description: '15 royalty-free beats, WAV + stems', digital: true, preview: media('beat-pack-preview.mp3'), image: media('beat-pack-cover.jpg') },
+  { id: 3, name: 'Drum Sample Pack', category: 'Music', price: 999, icon: '🥁', description: '200 one-shots and loops', digital: true, preview: media('sample-pack-preview.mp3'), image: media('drum-sample-pack-cover.jpg') },
   { id: 4, name: 'Logo Hoodie', category: 'Apparel', price: 5500, icon: '🧥', description: 'Heavyweight black hoodie' },
   { id: 5, name: 'Studio Tee', category: 'Apparel', price: 2500, icon: '👕', description: '100% cotton, screen printed' },
   { id: 6, name: 'Snapback Cap', category: 'Apparel', price: 2200, icon: '🧢', description: 'Embroidered logo' },
